@@ -166,6 +166,17 @@
     $('paleta').append(botao);
   }
 
+  // Gravação: toca só enquanto aparece na tela, e a pausa da pessoa vale.
+  const filme = $('filme');
+  let querTocar = !semMovimento.matches;
+  let filmeVisivel = false;
+  const ajustarFilme = () => { if (querTocar && filmeVisivel) filme.play().catch(() => {}); else filme.pause(); };
+  const rotular = () => { $('filme-botao').textContent = filme.paused ? 'Reproduzir' : 'Pausar'; };
+  filme.addEventListener('play', rotular);
+  filme.addEventListener('pause', rotular);
+  $('filme-botao').addEventListener('click', () => { querTocar = filme.paused; filmeVisivel = true; ajustarFilme(); });
+  new IntersectionObserver(([e]) => { filmeVisivel = e.isIntersecting; ajustarFilme(); }, { threshold: .3 }).observe(filme);
+
   // Entrada: as capas saem do centro para o arco.
   if (!semMovimento.matches) {
     pecas.forEach(({ peca }) => { peca.style.transform = 'translate(0, calc(var(--u) * 12)) scale(.3)'; });

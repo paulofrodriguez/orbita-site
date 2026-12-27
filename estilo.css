@@ -66,7 +66,7 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 .legenda button[hidden] { display: none; }
 .legenda svg { width: 1.35rem; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; transition: transform 160ms var(--saida); }
 .legenda button:hover svg { transform: scale(1.25); }
-h1 { margin-top: calc(var(--u) * 1.3); font-size: min(calc(var(--u) * 3.7), 9.4vw); font-weight: 800; line-height: 1.02; letter-spacing: -.035em; text-shadow: 0 2px 30px rgba(0,0,0,.45); }
+h1 { margin-top: calc(var(--u) * 1.3); font-size: min(calc(var(--u) * 4.2), 12vw); font-weight: 800; line-height: 1.02; letter-spacing: -.035em; text-shadow: 0 2px 30px rgba(0,0,0,.45); }
 .chamada p { max-width: 35rem; margin: calc(var(--u) * 1.1) auto calc(var(--u) * 1.7); font-size: 1.1875rem; line-height: 1.5; text-shadow: 0 1px 12px rgba(0,0,0,.6); text-wrap: pretty; }
 .dica { position: absolute; inset: auto 1.25rem calc(var(--u) * 1.3); text-align: center; color: var(--apoio); font-size: .9375rem; }
 .com-toque { display: none; }
@@ -77,9 +77,18 @@ section:not(.abertura) { padding: clamp(5rem, 11vw, 9rem) var(--margem) 0; max-w
 .cabeca { display: grid; gap: 1.1rem; margin-bottom: clamp(2rem, 4vw, 3.5rem); }
 .cabeca p { max-width: 38rem; color: var(--apoio); font-size: 1.1875rem; text-wrap: pretty; }
 
-.tela img { display: block; width: 100%; height: auto; border-radius: clamp(.6rem, 1.4vw, 1.25rem); box-shadow: 0 0 0 1px var(--linha); }
+.sofa ol { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, 1fr); gap: clamp(1.25rem, 2.4vw, 2.5rem); }
+.sofa li { position: relative; padding-top: 2.4rem; }
+.sofa li::before { content: ""; position: absolute; top: .42rem; left: 0; right: calc(clamp(1.25rem, 2.4vw, 2.5rem) * -1); height: 2px; background: var(--linha); }
+.sofa li:last-child::before { right: 0; }
+.sofa li::after { content: ""; position: absolute; top: 0; left: 0; width: .95rem; height: .95rem; border-radius: 50%; background: var(--destaque); box-shadow: 0 0 0 .4rem var(--fundo); }
+.sofa strong { display: block; margin-bottom: .4rem; font: 700 1.625rem/1.2 "Red Hat Display", system-ui, sans-serif; letter-spacing: -.02em; }
+.sofa span { color: var(--apoio); text-wrap: pretty; }
+
+.tela :is(img, video) { display: block; width: 100%; height: auto; border-radius: clamp(.6rem, 1.4vw, 1.25rem); box-shadow: 0 0 0 1px var(--linha); }
 .par { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(1.25rem, 2vw, 2rem); margin-top: clamp(1.25rem, 2vw, 2rem); }
 figcaption { padding-top: 1rem; max-width: 32rem; color: var(--apoio); }
+#filme-botao { margin-right: .8rem; padding: .35rem 1.1rem; border-radius: 999px; background: var(--superficie); color: var(--texto); font-weight: 600; }
 figcaption strong, .limites strong { color: var(--texto); font-weight: 600; }
 
 .recursos { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 2.5rem clamp(2rem, 6vw, 6rem); align-items: start; }
@@ -121,10 +130,15 @@ footer p { max-width: 48rem; }
 @media (max-width: 50rem) {
   .topo nav a:not(.topo-baixar) { display: none; }
   .par, .recursos, .recursos dl > div { grid-template-columns: 1fr; }
+  .sofa ol { grid-template-columns: 1fr; gap: 0; }
+  .sofa li { padding: 0 0 1.8rem 2.2rem; }
+  .sofa li::before { top: .6rem; bottom: -.6rem; left: .42rem; right: auto; width: 2px; height: auto; }
+  .sofa li:last-child::before { display: none; }
+  .sofa li::after { top: .5rem; }
   .recursos h2 { position: static; }
   .limites ul { columns: 1; }
   .chamada p { font-size: 1.0625rem; }
-  h1 { font-size: min(calc(var(--u) * 3.4), 10.6vw); }
+  h1 { font-size: min(calc(var(--u) * 3.9), 13vw); }
   footer { flex-direction: column; align-items: flex-start; }
 }
 @media (prefers-reduced-motion: reduce) {

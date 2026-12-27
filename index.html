@@ -3,13 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Órbita: seus jogos do PC em uma tela só</title>
-  <meta name="description" content="O Órbita reúne os jogos da Steam, Epic Games, GOG e Xbox em uma tela só, feita para usar do sofá com controle ou teclado. Para Windows.">
+  <title>Órbita: seu PC vira um console</title>
+  <meta name="description" content="Uma experiência de console para o seu PC: tela cheia, fluida e feita para jogar do sofá, com o controle na mão. Para Windows.">
   <meta name="theme-color" content="#111112">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
-  <meta property="og:title" content="Órbita: seus jogos do PC em uma tela só">
-  <meta property="og:description" content="Steam, Epic Games, GOG e Xbox juntos, do sofá, com controle ou teclado.">
+  <meta property="og:title" content="Órbita: seu PC vira um console">
+  <meta property="og:description" content="Tela cheia, fluida e feita para jogar do sofá, com o controle na mão.">
   <meta property="og:image" content="https://paulofrodriguez.github.io/orbita-site/assets/compartilhar.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/png" href="assets/icone.png">
@@ -23,7 +23,8 @@
   <header class="topo">
     <a class="marca" href="#inicio" aria-label="Órbita, início"><img class="logo" src="assets/logo.svg" alt="" width="2172" height="724"></a>
     <nav aria-label="Seções">
-      <a href="#telas">Telas</a>
+      <a href="#sofa">Do sofá</a>
+      <a href="#telas">Em movimento</a>
       <a href="#recursos">O que faz</a>
       <a href="#limites">O que não faz</a>
       <a class="topo-baixar" href="#baixar">Baixar</a>
@@ -44,20 +45,35 @@
           <button type="button" id="proximo" aria-label="Próximo jogo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
           <button type="button" id="pausa" aria-label="Pausar a rotação" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6v12M15 6v12"/></svg></button>
         </div>
-        <h1>Seus jogos do PC,<br>em uma tela só.</h1>
-        <p>O Órbita junta Steam, Epic Games, GOG e Xbox em uma tela cheia, para jogar do sofá com controle ou teclado.</p>
+        <h1>Seu PC vira<br>um console.</h1>
+        <p>Sente no sofá, pegue o controle e jogue. O Órbita cuida da tela, do começo ao fim da partida.</p>
         <a class="botao" href="#baixar">Baixar para Windows</a>
       </div>
       <p class="dica"><span id="dica"><span class="com-teclas">Gire com <kbd>←</kbd> <kbd>→</kbd> ou com o seu controle.</span><span class="com-toque">Deslize para girar.</span></span> Os jogos mostrados são fictícios.</p>
     </section>
 
+    <section class="sofa" id="sofa">
+      <div class="cabeca">
+        <h2>Do sofá, do começo ao fim.</h2>
+        <p>O PC continua ali, mas você não precisa mexer nele a cada jogo.</p>
+      </div>
+      <ol>
+        <li><strong>Ligue</strong><span>O Órbita pode abrir em tela cheia assim que você entra no Windows.</span></li>
+        <li><strong>Escolha</strong><span>Gire a órbita com o direcional ou o analógico. A arte do jogo toma a tela.</span></li>
+        <li><strong>Jogue</strong><span>Um botão abre o jogo, e as janelas da Steam ficam escondidas.</span></li>
+        <li><strong>Volte</strong><span>Feche o jogo e o Órbita já está na frente, com o controle respondendo.</span></li>
+        <li><strong>Desligue</strong><span>O menu Energia desliga o PC sem você levantar.</span></li>
+      </ol>
+    </section>
+
     <section class="telas" id="telas">
       <div class="cabeca">
-        <h2>A tela inteira é do jogo.</h2>
-        <p>A arte do jogo escolhido ocupa o fundo e o resto sai da frente. Na biblioteca, um toque no gatilho pula para a próxima letra.</p>
+        <h2>Fluido a cada toque.</h2>
+        <p>As capas deslizam, o fundo acompanha e cada movimento tem o próprio som. Esta é a interface do app, gravada em uso.</p>
       </div>
       <figure class="tela larga">
-        <img src="assets/telas/biblioteca-1280.webp" srcset="assets/telas/biblioteca-1280.webp 1280w, assets/telas/biblioteca-2560.webp 2560w" sizes="(min-width: 1500px) 1400px, 94vw" width="2560" height="1440" loading="lazy" alt="Biblioteca do Órbita: capas em arco sobre a arte do jogo selecionado, com o alfabeto embaixo.">
+        <video id="filme" src="assets/telas/orbita-em-uso.mp4" poster="assets/telas/biblioteca-1280.webp" width="1920" height="1080" muted loop playsinline preload="none" aria-label="Gravação do Órbita: a biblioteca gira, um jogo abre e fecha, e o Centro de controle aparece."></video>
+        <figcaption><button type="button" id="filme-botao">Reproduzir</button> <span>Gravação sem som, com jogos fictícios.</span></figcaption>
       </figure>
       <div class="par">
         <figure class="tela">
@@ -66,7 +82,7 @@
         </figure>
         <figure class="tela">
           <img src="assets/telas/centro-1280.webp" srcset="assets/telas/centro-1280.webp 1280w, assets/telas/centro-2560.webp 2560w" sizes="(min-width: 1500px) 690px, (min-width: 800px) 46vw, 94vw" width="2560" height="1440" loading="lazy" alt="Centro de controle aberto sobre a tela, com busca, filtros, ajustes e energia.">
-          <figcaption><strong>Centro de controle.</strong> Busca, filtros, ajustes e o menu Energia, sem largar o controle.</figcaption>
+          <figcaption><strong>Tudo a um botão.</strong> O Centro de controle traz busca, filtros, ajustes e energia, sem largar o controle.</figcaption>
         </figure>
       </div>
     </section>
@@ -74,12 +90,12 @@
     <section class="recursos" id="recursos">
       <h2>O que ele faz</h2>
       <dl>
-        <div><dt>Encontra seus jogos</dt><dd>Lê o que está instalado da Steam, Epic Games, GOG e Xbox, incluindo Microsoft Store e Game Pass.</dd></div>
+        <div><dt>Funciona pelo controle</dt><dd>Menus, busca, ajustes e energia respondem ao controle e ao teclado. Para escrever, há um teclado na tela.</dd></div>
+        <div><dt>Traz seus jogos junto</dt><dd>Encontra o que está instalado da Steam, Epic Games, GOG e Xbox, incluindo Game Pass, e abre tudo do mesmo jeito.</dd></div>
         <div><dt>Deixa a Steam fora do caminho</dt><dd>Se ela estiver aberta, as janelas dela ficam escondidas. Se estiver fechada, o Órbita tenta abrir o jogo sem ela e pergunta antes quando o jogo precisa dela.</dd></div>
         <div><dt>Mostra o que falta instalar</dt><dd>A lista “Não instalados” traz jogos da Steam, Epic e GOG. Para a Steam, você conecta a conta com uma chave gratuita, e o app mostra o passo a passo.</dd></div>
         <div><dt>Organiza a biblioteca</dt><dd>Busca, filtros, favoritos e coleções. Dá para ocultar jogos e fixar até cinco no Início.</dd></div>
         <div><dt>Abre os outros aplicativos</dt><dd>Steam, GOG Galaxy, Epic Games, Xbox e Discord ficam em Lançadores, quando instalados.</dd></div>
-        <div><dt>Cuida do computador</dt><dd>Desliga, reinicia, suspende se o PC permitir e pode abrir junto com o Windows.</dd></div>
       </dl>
     </section>
 
@@ -97,6 +113,7 @@
         <p>Esta é uma versão inicial, e o projeto continua em desenvolvimento.</p>
       </div>
       <ul>
+        <li><strong>Nem tudo dá para fazer do sofá.</strong> Instalar jogos, conectar a conta da Steam e usar Epic Games ou Discord ainda pedem mouse e teclado.</li>
         <li><strong>Não vende, baixa nem instala jogos.</strong> Isso continua no aplicativo de cada loja.</li>
         <li><strong>A aba Loja é só um lugar guardado.</strong> Ela mostra 30 jogos fictícios para um plano futuro, sem data. Nada ali está à venda.</li>
         <li><strong>O login ainda não funciona.</strong> Todos usam como visitante, com os jogos do próprio PC.</li>

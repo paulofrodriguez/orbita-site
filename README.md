@@ -16,7 +16,7 @@ O instalador fica na release, e não no repositório, porque passa do limite de 
 
 ## Imagens
 
-- `assets/telas/`: a interface real da versão 0.1.13, com jogos fictícios no lugar da biblioteca.
+- `assets/telas/`: imagens e gravação da interface real da versão 0.1.13, com jogos fictícios no lugar da biblioteca.
 - `assets/jogos/`: artes criadas para o catálogo fictício do Órbita. Não use capas de jogos comerciais aqui.
 - `assets/fontes/`: Red Hat Display e Red Hat Text, sob a SIL Open Font License.
 - `temas.js`: nomes e cores copiados do catálogo de temas do aplicativo.
