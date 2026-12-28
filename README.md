@@ -14,6 +14,10 @@ Página de divulgação e download do Órbita. É HTML, CSS e JavaScript puros, 
 
 Os instaladores ficam na release, e não no repositório, porque passam do limite de 100 MB por arquivo do GitHub.
 
+## Ideias e problemas
+
+A seção `ideias` leva às Discussions (ideias e votos) e às Issues (problemas) deste repositório. As duas precisam continuar ligadas em Settings.
+
 ## Imagens
 
 - `assets/telas/`: imagens e gravação da interface real da versão 0.1.17, com jogos fictícios no lugar da biblioteca.
