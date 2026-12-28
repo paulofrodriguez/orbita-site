@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Órbita: seu PC vira um console</title>
-  <meta name="description" content="Uma experiência de console para o seu PC: tela cheia, fluida e feita para jogar do sofá, com o controle na mão. Para Windows.">
+  <meta name="description" content="Uma experiência de console para o seu PC: tela cheia, fluida e feita para jogar do sofá, com o controle na mão. Para Windows e Linux.">
   <meta name="theme-color" content="#111112">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
@@ -26,6 +26,7 @@
       <a href="#sofa">Do sofá</a>
       <a href="#telas">Em movimento</a>
       <a href="#recursos">O que faz</a>
+      <a href="#novidades">Novidades</a>
       <a href="#limites">O que não faz</a>
       <a class="topo-baixar" href="#baixar">Baixar</a>
     </nav>
@@ -47,7 +48,7 @@
         </div>
         <h1>Seu PC vira<br>um console.</h1>
         <p>Sente no sofá, pegue o controle e jogue. O Órbita cuida da tela, do começo ao fim da partida.</p>
-        <a class="botao" href="#baixar">Baixar para Windows</a>
+        <a class="botao" href="#baixar">Baixar para Windows ou Linux</a>
       </div>
       <p class="dica"><span id="dica"><span class="com-teclas">Gire com <kbd>←</kbd> <kbd>→</kbd> ou com o seu controle.</span><span class="com-toque">Deslize para girar.</span></span> Os jogos mostrados são fictícios.</p>
     </section>
@@ -58,9 +59,9 @@
         <p>O PC continua ali, mas você não precisa mexer nele a cada jogo.</p>
       </div>
       <ol>
-        <li><strong>Ligue</strong><span>O Órbita pode abrir em tela cheia assim que você entra no Windows.</span></li>
+        <li><strong>Ligue</strong><span>O Órbita pode abrir em tela cheia assim que você entra na sua conta do computador.</span></li>
         <li><strong>Escolha</strong><span>Gire a órbita com o direcional ou o analógico. A arte do jogo toma a tela.</span></li>
-        <li><strong>Jogue</strong><span>Um botão abre o jogo, e as janelas da Steam ficam escondidas.</span></li>
+        <li><strong>Jogue</strong><span>Um botão abre o jogo. No Windows, a janela da loja fica escondida atrás dele.</span></li>
         <li><strong>Volte</strong><span>Feche o jogo e o Órbita já está na frente, com o controle respondendo.</span></li>
         <li><strong>Desligue</strong><span>O menu Energia desliga o PC sem você levantar.</span></li>
       </ol>
@@ -91,11 +92,11 @@
       <h2>O que ele faz</h2>
       <dl>
         <div><dt>Funciona pelo controle</dt><dd>Menus, busca, ajustes e energia respondem ao controle e ao teclado. Para escrever, há um teclado na tela.</dd></div>
-        <div><dt>Traz seus jogos junto</dt><dd>Encontra o que está instalado da Steam, Epic Games, GOG e Xbox, incluindo Game Pass, e abre tudo do mesmo jeito.</dd></div>
-        <div><dt>Deixa a Steam fora do caminho</dt><dd>Se ela estiver aberta, as janelas dela ficam escondidas. Se estiver fechada, o Órbita tenta abrir o jogo sem ela e pergunta antes quando o jogo precisa dela.</dd></div>
-        <div><dt>Mostra o que falta instalar</dt><dd>A lista “Não instalados” traz jogos da Steam, Epic e GOG. Para a Steam, você conecta a conta com uma chave gratuita, e o app mostra o passo a passo.</dd></div>
+        <div><dt>Traz seus jogos junto</dt><dd>Encontra o que está instalado da Steam, Epic Games, GOG e Xbox, incluindo Game Pass, e abre tudo do mesmo jeito. No Linux, são Steam, Epic e GOG.</dd></div>
+        <div><dt>Deixa a loja fora do caminho</dt><dd>No Windows, Steam, Epic e GOG abrem escondidas junto com o jogo, para o save na nuvem e as conquistas continuarem com elas. Se a loja precisar de uma resposta sua, a janela aparece.</dd></div>
+        <div><dt>Mostra o que falta instalar</dt><dd>A lista “Não instalados” traz jogos das suas contas Steam, Epic e GOG, sem pedir sua senha. O botão Instalar abre a instalação na loja certa.</dd></div>
         <div><dt>Organiza a biblioteca</dt><dd>Busca, filtros, favoritos e coleções. Dá para ocultar jogos e fixar até cinco no Início.</dd></div>
-        <div><dt>Abre os outros aplicativos</dt><dd>Steam, GOG Galaxy, Epic Games, Xbox e Discord ficam em Lançadores, quando instalados.</dd></div>
+        <div><dt>Abre os outros aplicativos</dt><dd>Steam, GOG Galaxy, Epic Games, Xbox e Discord ficam em Lançadores, quando instalados. No Linux, o Heroic também.</dd></div>
       </dl>
     </section>
 
@@ -107,19 +108,36 @@
       <div class="paleta" id="paleta" role="group" aria-label="Temas do Órbita"></div>
     </section>
 
+    <section class="limites" id="novidades">
+      <div class="cabeca">
+        <h2>Novidades da versão 0.1.17</h2>
+        <p>O que mudou desde a 0.1.13, a versão anterior deste site.</p>
+      </div>
+      <ul>
+        <li><strong>Chegou ao Linux.</strong> Há pacotes para Ubuntu, Debian, Fedora e Arch, e um arquivo com instalador para as outras distribuições.</li>
+        <li><strong>A Steam não precisa mais de chave.</strong> Com a sua conta aberta na Steam deste PC, os jogos não instalados já aparecem. A chave virou opcional.</li>
+        <li><strong>Botão Instalar.</strong> Ele fica no lugar do Jogar nos jogos que faltam e abre a instalação na Steam, Epic ou GOG.</li>
+        <li><strong>Conecte suas contas.</strong> Uma tela só, com a ajuda de cada loja.</li>
+        <li><strong>A loja abre junto, sem aparecer.</strong> No Windows, Steam, Epic e GOG agora sempre acompanham o jogo, para o save na nuvem poder sincronizar. A janela da loja pode piscar por um instante.</li>
+        <li><strong>Jogar não fica mais preso.</strong> Se você cancela uma pergunta da Steam, o botão volta em poucos segundos.</li>
+        <li><strong>Todas as lojas no Centro de controle.</strong> Ele mostra quantos jogos cada uma tem instalados.</li>
+        <li><strong>Proton ligado para você, no Linux.</strong> O Órbita ativa a compatibilidade da Steam para jogos de Windows na primeira vez que abre com ela fechada. Dá para desligar na Steam.</li>
+      </ul>
+    </section>
+
     <section class="limites" id="limites">
       <div class="cabeca">
         <h2>O que ele ainda não faz</h2>
         <p>Esta é uma versão inicial, e o projeto continua em desenvolvimento.</p>
       </div>
       <ul>
-        <li><strong>Nem tudo dá para fazer do sofá.</strong> Instalar jogos, conectar a conta da Steam e usar Epic Games ou Discord ainda pedem mouse e teclado.</li>
-        <li><strong>Não vende, baixa nem instala jogos.</strong> Isso continua no aplicativo de cada loja.</li>
+        <li><strong>Nem tudo dá para fazer do sofá.</strong> Entrar na conta das lojas, instalar pela Epic ou pela GOG e usar o Discord ainda pedem mouse e teclado.</li>
+        <li><strong>Não vende nem baixa jogos.</strong> O botão Instalar só abre a loja, e a instalação acontece nela.</li>
         <li><strong>A aba Loja é só um lugar guardado.</strong> Ela mostra 30 jogos fictícios para um plano futuro, sem data. Nada ali está à venda.</li>
         <li><strong>O login ainda não funciona.</strong> Todos usam como visitante, com os jogos do próprio PC.</li>
-        <li><strong>Sem a Steam aberta, os recursos dela ficam de fora.</strong> São eles: save na nuvem, conquistas, tempo de jogo e partidas online que dependam dela. Alguns jogos só abrem com ela.</li>
+        <li><strong>O Linux acabou de chegar.</strong> Foi testado pouco e com poucos jogos reais. Os jogos da GOG vêm pelo Heroic, e os do Xbox ficam de fora.</li>
         <li><strong>Não se atualiza sozinho.</strong> Você instala a versão nova por cima, e seus dados ficam.</li>
-        <li><strong>Só para Windows, um perfil por vez.</strong> Linux e perfis para várias pessoas estão nos planos, sem data.</li>
+        <li><strong>Um perfil por vez.</strong> Perfis para várias pessoas estão nos planos, sem data.</li>
       </ul>
     </section>
 
@@ -127,18 +145,58 @@
       <div class="disco">
         <div class="anel" aria-hidden="true"></div>
         <h2>Baixe o Órbita</h2>
-        <a class="botao grande" id="link-download" href="https://github.com/paulofrodriguez/orbita-site/releases/download/v0.1.13/Orbita-Setup-0.1.13.exe">Baixar o instalador</a>
-        <p class="ficha">Versão 0.1.13, Windows 64 bits, 124 MB</p>
+        <a class="botao grande" id="link-download" href="https://github.com/paulofrodriguez/orbita-site/releases/download/v0.1.17/Orbita-Setup-0.1.17.exe">Baixar para Windows</a>
+        <p class="ficha">Versão 0.1.17, Windows 64 bits, 124 MB</p>
+        <a class="para-linux" href="#linux">Baixar para Linux</a>
+      </div>
+      <div class="linux" id="linux">
+        <h3>Para Linux, 64 bits</h3>
+        <p>Baixe o pacote do seu sistema, abra o terminal na pasta do download e rode o comando.</p>
+        <ul>
+          <li>
+            <h4>Ubuntu e Debian</h4>
+            <a href="https://github.com/paulofrodriguez/orbita-site/releases/download/v0.1.17/orbita_0.1.17_amd64.deb" aria-label="Baixar para Ubuntu e Debian">orbita_0.1.17_amd64.deb</a> <span>112 MB</span>
+            <pre><code>sudo apt install ./orbita_0.1.17_amd64.deb</code></pre>
+          </li>
+          <li>
+            <h4>Arch, CachyOS e BigLinux</h4>
+            <a href="https://github.com/paulofrodriguez/orbita-site/releases/download/v0.1.17/orbita-0.1.17-x86_64.pkg.tar.xz" aria-label="Baixar para Arch, CachyOS e BigLinux">orbita-0.1.17-x86_64.pkg.tar.xz</a> <span>104 MB</span>
+            <pre><code>sudo pacman -U ./orbita-0.1.17-x86_64.pkg.tar.xz</code></pre>
+          </li>
+          <li>
+            <h4>Fedora</h4>
+            <a href="https://github.com/paulofrodriguez/orbita-site/releases/download/v0.1.17/orbita-0.1.17.x86_64.rpm" aria-label="Baixar para Fedora">orbita-0.1.17.x86_64.rpm</a> <span>101 MB</span>
+            <pre><code>sudo dnf install ./orbita-0.1.17.x86_64.rpm</code></pre>
+          </li>
+          <li>
+            <h4>Outras distribuições</h4>
+            <a href="https://github.com/paulofrodriguez/orbita-site/releases/download/v0.1.17/orbita-0.1.17-linux-x64.tar.gz" aria-label="Baixar para Outras distribuições">orbita-0.1.17-linux-x64.tar.gz</a> <span>133 MB</span>
+            <pre><code>tar -xzf orbita-0.1.17-linux-x64.tar.gz
+cd orbita-0.1.17-linux-x64
+./install.sh</code></pre>
+          </li>
+        </ul>
       </div>
       <div class="aviso">
           <h3>O Windows pode mostrar um aviso</h3>
           <p>O instalador ainda não tem assinatura digital. Se aparecer “O Windows protegeu o computador”, escolha <b>Mais informações</b> e depois <b>Executar assim mesmo</b>. Com o Controle Inteligente de Aplicativos ligado, o Windows bloqueia a instalação.</p>
           <details>
             <summary>Conferir se o arquivo é o original</summary>
-            <p>No PowerShell, na pasta do download:</p>
-            <pre><code>Get-FileHash .\Orbita-Setup-0.1.13.exe</code></pre>
-            <p>O resultado (SHA-256) deve ser:</p>
-            <pre><code class="hash">3351a8604cafc4e66183fdcf855baadde23fe8c67d3c8a629c9ace6a5ef7970f</code></pre>
+            <p>Na pasta do download, rode no PowerShell do Windows:</p>
+            <pre><code>Get-FileHash .\Orbita-Setup-0.1.17.exe</code></pre>
+            <p>Ou no terminal do Linux, com o nome do seu arquivo:</p>
+            <pre><code>sha256sum orbita_0.1.17_amd64.deb</code></pre>
+            <p>O resultado (SHA-256) deve ser igual ao do seu arquivo:</p>
+            <p class="arquivo">Orbita-Setup-0.1.17.exe</p>
+            <pre><code class="hash">0e4b31cbb9992f74867cd1034e635e42a3ec69bcb116bc48d45ba5d2513c5919</code></pre>
+            <p class="arquivo">orbita_0.1.17_amd64.deb</p>
+            <pre><code class="hash">8c9308e92fce0ab5bd7be0f1f96a0ae414fea391e9452d6d8a6660a36e9976c1</code></pre>
+            <p class="arquivo">orbita-0.1.17-x86_64.pkg.tar.xz</p>
+            <pre><code class="hash">208924131199cacc5e29a42165c8fdc8a0602860c4fcc78742ed19cc9f9de0fc</code></pre>
+            <p class="arquivo">orbita-0.1.17.x86_64.rpm</p>
+            <pre><code class="hash">01022cca914e81d91d91495effc7bec789b5588d5f4b3e34f3941d78dae37873</code></pre>
+            <p class="arquivo">orbita-0.1.17-linux-x64.tar.gz</p>
+            <pre><code class="hash">185da6c37a7878ee010e1503e9492b1a0785ac8729ddb33a4a6b55a8fd5e5c5f</code></pre>
           </details>
       </div>
     </section>

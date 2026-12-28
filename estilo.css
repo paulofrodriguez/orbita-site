@@ -116,6 +116,17 @@ section.baixar { position: relative; isolation: isolate; max-width: none; overfl
 .anel { position: absolute; z-index: -1; inset: 0; border-radius: 50%; background: radial-gradient(closest-side, var(--fundo) 98.4%, transparent 98.8%), conic-gradient(from -50deg, var(--texto), var(--destaque) 18%, transparent 40% 64%, var(--destaque) 86%, var(--texto)); }
 .disco .botao { margin-top: 2.2rem; }
 .ficha { margin-top: 1.4rem; color: var(--apoio); }
+.para-linux { margin-top: .9rem; padding: .4rem .6rem; color: var(--texto); font-weight: 600; text-underline-offset: .25em; }
+.linux { width: 100%; max-width: 68rem; margin-top: 5rem; scroll-margin-top: 3rem; }
+.linux h3 { font-size: clamp(1.6rem, 2.6vw, 2.1rem); }
+.linux > p { margin-top: .5rem; color: var(--apoio); }
+.linux ul { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 2rem clamp(2rem, 5vw, 4rem); margin-top: 2rem; }
+.linux li { min-width: 0; padding-top: 1.4rem; border-top: 1px solid var(--linha); }
+.linux h4 { margin: 0 0 .3rem; font: 600 1.1875rem/1.4 "Red Hat Text", system-ui, sans-serif; }
+.linux a { color: var(--texto); font-weight: 500; text-underline-offset: .25em; overflow-wrap: anywhere; }
+.linux li span { color: var(--apoio); white-space: nowrap; }
+.linux pre { margin-bottom: 0; }
+.arquivo { color: var(--texto); overflow-wrap: anywhere; }
 .aviso { max-width: 35rem; margin-top: 4rem; color: var(--apoio); }
 .aviso h3 { margin-bottom: .5rem; color: var(--texto); font-size: 1.1875rem; }
 .aviso b { color: var(--texto); font-weight: 600; }
@@ -137,6 +148,7 @@ footer p { max-width: 48rem; }
   .sofa li::after { top: .5rem; }
   .recursos h2 { position: static; }
   .limites ul { columns: 1; }
+  .linux ul { grid-template-columns: 1fr; }
   .chamada p { font-size: 1.0625rem; }
   h1 { font-size: min(calc(var(--u) * 3.9), 13vw); }
   footer { flex-direction: column; align-items: flex-start; }
