@@ -7,7 +7,7 @@ Página de divulgação e download do Órbita. É HTML, CSS e JavaScript puros, 
 1. Crie uma release neste repositório com os cinco arquivos anexados, trocando o número da versão:
 
    ```powershell
-   gh release create v0.1.18 (Get-ChildItem ..\orbita\release\Orbita-Setup-0.1.18.exe, ..\orbita\release\linux\*0.1.18*).FullName --title "Órbita 0.1.18" --notes-file notas.md
+   gh release create v0.1.19 (Get-ChildItem ..\orbita\release\Orbita-Setup-0.1.19.exe, ..\orbita\release\linux\*0.1.19*).FullName --title "Órbita 0.1.19" --notes-file notas.md
    ```
 
 2. Em `index.html`, atualize a seção `novidades` e, na seção `baixar`, os links, a versão, os tamanhos, os comandos do Linux e os SHA-256.
