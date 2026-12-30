@@ -166,6 +166,20 @@
     $('paleta').append(botao);
   }
 
+  // Vídeo: o YouTube só carrega quando a pessoa pede.
+  $('video-abrir').addEventListener('click', (e) => {
+    if (e.ctrlKey || e.metaKey || e.shiftKey || location.protocol === 'file:') return;
+    e.preventDefault();
+    const quadro = document.createElement('iframe');
+    quadro.src = `https://www.youtube-nocookie.com/embed/${e.currentTarget.dataset.video}?autoplay=1&rel=0&hl=pt-BR`;
+    quadro.title = 'Vídeo do Órbita';
+    quadro.allow = 'autoplay; encrypted-media; fullscreen; picture-in-picture';
+    quadro.allowFullscreen = true;
+    quadro.referrerPolicy = 'strict-origin-when-cross-origin';
+    e.currentTarget.replaceWith(quadro);
+    quadro.focus();
+  });
+
   // Gravação: toca só enquanto aparece na tela, e a pausa da pessoa vale.
   const filme = $('filme');
   let querTocar = !semMovimento.matches;
